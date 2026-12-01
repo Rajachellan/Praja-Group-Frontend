@@ -14,6 +14,10 @@ export const metadata: Metadata = {
   title: 'Privacy Policy | Prajha Group',
   description: 'Privacy Policy for www.prajhagroup.com.',
   alternates: { canonical: 'https://www.prajhagroup.com/privacy-policy/' },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 const sections = [

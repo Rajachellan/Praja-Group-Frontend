@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import React from "react"
 
 import {
@@ -14,6 +15,28 @@ import PropertyManagementAnimationProps from './Animation'
 import Solutions from "./Solutions";
 import PropertyTypes from "./PropertyTypes";
 import Faqs from "./Faqs";
+
+export const metadata: Metadata = {
+  title: 'Property Management Services in Chennai | Prajha Group',
+  description:
+    'At Prajha Group, we provide comprehensive property management solutions in Chennai for flats, luxury villas, plots, farmlands, and gated communities, including NRI caretaking and estate care.',
+  alternates: {
+    canonical: 'https://www.prajhagroup.com/property-management/',
+  },
+  openGraph: {
+    title: 'Property Management Services in Chennai | Prajha Group',
+    description:
+      'At Prajha Group, we provide comprehensive property management solutions in Chennai for flats, luxury villas, plots, farmlands, and gated communities, including NRI caretaking and estate care.',
+    url: 'https://www.prajhagroup.com/property-management/',
+    siteName: 'Prajha Group',
+    type: 'website',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 function page(){
   return(
     <>

@@ -69,6 +69,10 @@ export async function generateMetadata({ params }: PublicBlogDetailProps): Promi
       images: image ? [{ url: image }] : [],
       type: 'article',
       publishedTime: blog.publishedAt || blog.createdAt
+    },
+    robots: {
+      index: true,
+      follow: true,
     }
   };
 }
