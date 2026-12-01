@@ -35,7 +35,7 @@ import {
   MapPin,
   CheckCircle, Home
 } from 'lucide-react';
-import ConstructionBadge from './Animation'
+import ConstructionBadge from './Animation';
 import Services from './Services';
 import WhyChooseUs from './WhyChooseUs';
 import ProjectsShowcase from '../components/ProjectsShowcase';
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   //   'residential development Chennai',
   // ],
   alternates: {
-    canonical: 'https://www.prajhagroup.com/constructions/',
+    canonical: 'https://prajhagroup.com/constructions/',
   },
   openGraph: {
     title: 'Top Construction Company Chennai | Prajha Group Services',
@@ -498,7 +498,7 @@ export default function ConstructionsPage() {
           {/* Action CTA Row */}
           <div className="flex flex-wrap items-center justify-center gap-6">
             <Link
-              href="/contact-us"
+              href="/contact-us/"
               className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-[#166534] hover:bg-[#166534] text-white font-bold text-base transition-all duration-300 shadow-lg hover:shadow-xl"
             >
               <span>Book Free Site Consultation</span>

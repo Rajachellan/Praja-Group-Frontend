@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   description:
     'Own land and exploring a joint venture? Submit your property details to Prajha Group to discuss potential land development opportunities.',
   alternates: {
-    canonical: 'https://www.prajhagroup.com/landowners/',
+    canonical: 'https://prajhagroup.com/landowners/',
   },
   openGraph: {
     title: 'Joint Venture Opportunities for Landowners | Prajha Group',
@@ -673,7 +673,7 @@ export default function LandownersPage() {
                 </div>
                 <div className="pt-4 mt-4 border-t border-slate-200">
                   <Link
-                    href="/blogs"
+                    href="/blogs/"
                     className="text-xs font-bold text-[#166534] hover:text-[#0F2D24] inline-flex items-center gap-1 group-hover:underline"
                   >
                     <span>Explore the Land Development Guide</span>
@@ -697,7 +697,7 @@ export default function LandownersPage() {
                 </div>
                 <div className="pt-4 mt-4 border-t border-slate-200">
                   <Link
-                    href="/blogs"
+                    href="/blogs/"
                     className="text-xs font-bold text-[#166534] hover:text-[#0F2D24] inline-flex items-center gap-1 group-hover:underline"
                   >
                     <span>Read the Guide</span>
@@ -721,7 +721,7 @@ export default function LandownersPage() {
                 </div>
                 <div className="pt-4 mt-4 border-t border-slate-200">
                   <Link
-                    href="/blogs"
+                    href="/blogs/"
                     className="text-xs font-bold text-[#166534] hover:text-[#0F2D24] inline-flex items-center gap-1 group-hover:underline"
                   >
                     <span>Read More</span>

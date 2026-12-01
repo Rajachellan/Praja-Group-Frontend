@@ -12,7 +12,7 @@ import {
   Layers
 } from 'lucide-react';
 import Link from "next/link";
-import RealEstateDeveloperAnimation from './Animation'
+import RealEstateDeveloperAnimation from './Animation';
 import Solutions from "./Solutions";
 import Services from "./Services";
 import WhyChooseUs from "./WhyChooseUs";
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description:
     'Discover premier real estate development services in Chennai with Prajha Group. We specialize in residential flats, luxury villas, gated communities, and prime plots. Contact us today to turn your property dreams into reality.',
   alternates: {
-    canonical: 'https://www.prajhagroup.com/developers/',
+    canonical: 'https://prajhagroup.com/developers/',
   },
   openGraph: {
     title: 'Top Real Estate Developers Chennai | Prajha Group',
@@ -146,7 +146,7 @@ function page() {
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </Link>
 
-                  <Link href={'/contact-us'}
+                  <Link href={'/contact-us/'}
                     aria-label="Villa For Sale"
                     className="sale-btn" >
                     <div className="w-7 h-7 rounded-full bg-emerald-100/80 border border-emerald-600/30 flex items-center justify-center text-[#166534] group-hover:bg-[#166534] group-hover:text-white transition-all duration-200 shrink-0">

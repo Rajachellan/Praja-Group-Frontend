@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description:
     'Our Company Prajha Group of Company is a Chennai based firm that specializes in Engineering Procurement Contracting, construction : Infrastructure & Building, Building Maintenance , Empowering Challenged, academy for skill developments and having Prajha Trust for social responsibilities.Started in 2010 by Mr. P.R.BabuPrabakaran, an Engineering Graduate who has done',
   alternates: {
-    canonical: 'https://www.prajhagroup.com/about-us/',
+    canonical: 'https://prajhagroup.com/about-us/',
   },
   openGraph: {
     title: 'About Prajha Group | Chennai Construction & Real Estate Leaders',
@@ -139,7 +139,7 @@ export default function AboutUsPage() {
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 pt-2 w-full">
                   <Link
-                    href="/contact-us"
+                    href="/contact-us/"
                     className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3.5 sm:py-4 rounded-2xl bg-[#166534] hover:bg-[#0f4624] text-white font-bold text-xs sm:text-sm transition-all shadow-md hover:shadow-lg uppercase tracking-wider w-full sm:w-auto"
                   >
                     <span>Connect With Our Leadership</span>
