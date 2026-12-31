@@ -118,6 +118,7 @@ export default function Footer() {
               {[
                 { name: 'Constructions', href: '/constructions/' },
                 { name: 'Developers', href: '/developers/' },
+                { name: 'Properties', href: '/properties/' },
                 // { name: 'Property Management', href: '/property-management/' },
                 { name: 'Land Owners', href: '/landowners/' },
                 { name: 'Associate Directors', href: '/associate-directors/' },

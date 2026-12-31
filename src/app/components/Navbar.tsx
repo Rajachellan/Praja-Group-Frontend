@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { ChevronDown, Menu, X, Clock, Phone, Mail, MapPin } from 'lucide-react';
 
 interface SubLink {
@@ -18,9 +19,10 @@ interface NavLink {
 }
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
-  const [activeTab, setActiveTab] = useState('Home');
+  const [clickedTab, setClickedTab] = useState<string | null>(null);
 
   const toggleMobileDropdown = (name: string) => {
     setOpenMobileDropdown((prev) => (prev === name ? null : name));
@@ -31,6 +33,7 @@ export default function Navbar() {
     { name: 'About Us', href: '/about-us/' },
     { name: 'Construction', href: '/constructions/' },
     { name: 'Developers', href: '/developers/' },
+    { name: 'Properties', href: '/properties/' },
     // {
     //   name: 'Services',
     //   href: '#services',
@@ -55,6 +58,23 @@ export default function Navbar() {
     { name: 'Blogs', href: '/blogs/' },
     { name: 'Contact Us', href: '/contact-us/' },
   ];
+
+  const getActiveTabFromPath = (currentPath: string | null): string => {
+    if (!currentPath || currentPath === '/') return 'Home';
+    const normalized = currentPath.endsWith('/') ? currentPath : `${currentPath}/`;
+    for (const link of navLinks) {
+      if (link.href !== '/' && !link.href.startsWith('#') && normalized.startsWith(link.href)) {
+        return link.name;
+      }
+      if (link.subLinks?.some((sub) => normalized.startsWith(sub.href))) {
+        return link.name;
+      }
+    }
+    return clickedTab || '';
+  };
+
+  const activeTab = getActiveTabFromPath(pathname);
+  const setActiveTab = (name: string) => setClickedTab(name);
 
   return (
     <header className="w-full sticky top-0 z-50 shadow-xs">
